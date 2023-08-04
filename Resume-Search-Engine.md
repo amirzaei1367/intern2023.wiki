@@ -33,7 +33,7 @@ This text is then tokenized and sent to the model for inference. The text genera
 7) repetition_penalty: the parameter for repetition penalty 1.0 means no penalty.
 8) length_penalty: Exponentioal penalty to the length that is used with beam-based generation. It is applied as an exponent to the sequence length, which in turn is used to divide the score of the sequence.
 
-To learn more about what these parameters do and the different generation strategies that can be employed please go [here] (https://huggingface.co/docs/transformers/main_classes/text_generation)
+To learn more about what these parameters do and the different generation strategies that can be employed please go [here](https://huggingface.co/docs/transformers/main_classes/text_generation)
 
 
 
