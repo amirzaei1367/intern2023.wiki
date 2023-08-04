@@ -2,5 +2,24 @@
 
 In this project, we looked at converting natural language questions into appropriate sql queries that can be used to query the database. These results are then displayed in a table format. To perform this conversion we are using the Llama2 model released by Meta Research. We are using a specific prompt to guide the model when it comes to generating the sql. Currently we are using the Llama2 7B-chat variant however other variants and models were also considered. The methodologies and techniques were based on the current research into the topic of text-2-sql which we will link below for reference. To evaluate our models we use the spider dataset released by Yale. In short, the spider dataset is a large scale complex and cross domain semantic parsing and text to sql dataset. For more information about this dataset please visit the official website [here](https://yale-lily.github.io/spider). The dataset consist 7000 samples of correct question and query pair along with the corresponding schema. The dataset also consists a dev set of 1300 samples which we used to evaluate the results. The link posted above, contains a leaderboard of various text-2-sql models at the time. 
 
-### Text Generation Strategy
-To generate sql queries we used a prompting strategy that is similar to the one that is described in this [paper](https://arxiv.org/abs/2304.11015). The model used in the paper was GPT4 and CodeX Davinci. The authors of the used a series of prompts to guide the model to generate the sql queries. Since Llama2 is not as powerful as GPT4, we had to make few adjustments to the prompting strategies. 
+### SQL Generation Strategy
+To generate sql queries we used a prompting strategy that is similar to the one that is described in this [paper](https://arxiv.org/abs/2304.11015). The model used in the paper was GPT4 and CodeX Davinci. The authors of the used a series of prompts to guide the model to generate the sql queries. Since Llama2 is not as powerful as GPT4, we had to make few adjustments to the prompting strategies. We used the following prompt:
+
+Convert the given question into a sql query using the given schema. Do not provide an explanation.
+
+We then concatenate the corresponding table schema to the prompt. We used the following schema representation to guide the model: 
+
+Table resume_data =[*, id, first_name, last_name, work_history, skills, certification, clearance, education]
+look for the following values in the education column = [high_school, Bachelor of Science, M.S. PhD]
+look for the following values in the skills column = [python, javascript, java, C/C++, SQL, Tableau, Excel]
+look for the following values in the clearance column = [NACI, MBI, NACLC, ANACI, BI, SSI]
+look for the following values in the certification column certification = [AWS, CISM, google_cloud, CISSP, PMP, Microsoft_Azure, no_certification, CISA, VCP-DCV, CCNP, PHR, SPHR, SHRM]
+primary_key is the id column
+
+We then take the natural language question and append it to the prompt and SCHEMA. So at this point our input text should have the following structure: prompt + schema + natural_language_question 
+
+We then have to add special tokens to the model. You can learn more about the model input [here](https://huggingface.co/blog/llama2). 
+ 
+
+
+
