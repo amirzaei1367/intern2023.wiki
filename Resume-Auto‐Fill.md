@@ -5,7 +5,7 @@ This code serves as a comprehensive solution for processing and managing resume 
 
 In addition to text extraction and field parsing, the code also includes functionalities for generating CSV files from the extracted data and creating PDF documents based on specific input parameters. The extracted data is not only appended to a CSV file but also uploaded to an AWS S3 bucket, providing a cloud-based storage solution. Moreover, a separate service within the code allows the conversion of certain information into a PDF file, offering a versatile way to present or share the data. These functionalities collectively provide a robust toolset that enables users to effectively manage large volumes of resume data without manual intervention, saving time and reducing potential errors.
 
-## Django LLM Strategy
+### Django LLM Strategy
 
 In this code, the Django framework is being utilized alongside a large language model to perform complex text processing, specifically for resume extraction. Django, a popular web framework, facilitates the creation of API endpoints that handle file uploads and various other requests, while the large language model is employed to understand and extract specific information from the resumes. The combination of Django with a language model forms a powerful strategy, enabling the development of a sophisticated service that can interpret human language within documents. By implementing this strategy, the application can automate the extraction of intricate details such as names, contact information, skills, and other elements from resumes, which would otherwise require extensive manual effort. It's a clear illustration of how machine learning and web development can be integrated to create efficient and intelligent data processing solutions.
 
@@ -34,4 +34,4 @@ Derives from `AppConfig` and is focused on loading pre-trained models for text p
 Within this class, a tokenizer and a causal language model are loaded from the "meta-llama/Llama-2-7b-chat-hf" path using the Transformers library by Hugging Face. 
 The model loads in 8-bit to reduce memory consumption. 
 
-## NER NLP Strategy
+### NER NLP Strategy
