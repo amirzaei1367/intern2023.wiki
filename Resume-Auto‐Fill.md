@@ -1,6 +1,10 @@
 
 ## Introduction
 
+This code serves as a comprehensive solution for processing and managing resume data. It is particularly useful for recruiters, HR departments, or job portals that need to sift through large numbers of resumes. The code takes uploaded files, including PDFs and Word documents, extracts text from them, and then further processes the text to obtain specific fields such as the candidate's name, phone number, email address, skills, education, work history, and other relevant details. By automating this extraction process, the code allows for streamlined handling of resumes, making it easier to organize and analyze the data within them.
+
+In addition to text extraction and field parsing, the code also includes functionalities for generating CSV files from the extracted data and creating PDF documents based on specific input parameters. The extracted data is not only appended to a CSV file but also uploaded to an AWS S3 bucket, providing a cloud-based storage solution. Moreover, a separate service within the code allows the conversion of certain information into a PDF file, offering a versatile way to present or share the data. These functionalities collectively provide a robust toolset that enables users to effectively manage large volumes of resume data without manual intervention, saving time and reducing potential errors.
+
 ## Django LLM Strategy
 
 Important Classes:
