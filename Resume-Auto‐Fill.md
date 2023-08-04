@@ -1,3 +1,8 @@
+
+## Introduction
+
+## Django LLM Strategy
+
 Important Classes:
 
 
@@ -22,3 +27,5 @@ Class 2: FileExtraction
 Derives from `AppConfig` and is focused on loading pre-trained models for text processing. 
 Within this class, a tokenizer and a causal language model are loaded from the "meta-llama/Llama-2-7b-chat-hf" path using the Transformers library by Hugging Face. 
 The model loads in 8-bit to reduce memory consumption. 
+
+## NER NLP Strategy
