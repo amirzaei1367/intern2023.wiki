@@ -35,6 +35,11 @@ This text is then tokenized and sent to the model for inference. The text genera
 
 To learn more about what these parameters do and the different generation strategies that can be employed please go [here](https://huggingface.co/docs/transformers/main_classes/text_generation)
 
+Once the output text has been generated, we then apply some processing such as removing any unwanted text that the model has generated and resulting processed text is the predicted sql query. Using the sqlalchemy framework we excute the predicted query to generate the results which we then display in a table format. 
+
+### Current Limitations
+Since Llama2-chat variant is trained on the causal language modeling objective, it can only generate text based on what it has already seen. This makes the strategy of prompting a unsupervised machine learning problem. Different prompts can generate different results. Even slight spelling change can generate different output text. 
+
 
 
 
