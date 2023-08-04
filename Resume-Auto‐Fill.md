@@ -7,6 +7,8 @@ In addition to text extraction and field parsing, the code also includes functio
 
 ## Django LLM Strategy
 
+In this code, the Django framework is being utilized alongside a large language model to perform complex text processing, specifically for resume extraction. Django, a popular web framework, facilitates the creation of API endpoints that handle file uploads and various other requests, while the large language model is employed to understand and extract specific information from the resumes. The combination of Django with a language model forms a powerful strategy, enabling the development of a sophisticated service that can interpret human language within documents. By implementing this strategy, the application can automate the extraction of intricate details such as names, contact information, skills, and other elements from resumes, which would otherwise require extensive manual effort. It's a clear illustration of how machine learning and web development can be integrated to create efficient and intelligent data processing solutions.
+
 Important Classes:
 
 
