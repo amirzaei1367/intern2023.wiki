@@ -18,7 +18,13 @@ primary_key is the id column
 
 We then take the natural language question and append it to the prompt and SCHEMA. So at this point our input text should have the following structure: prompt + schema + natural_language_question 
 
-We then have to add special tokens to the model. You can learn more about the model input [here](https://huggingface.co/blog/llama2). 
+There is a specific way we have to format our input to prompt Llama2. We do this by formating our input and by adding special tokens. These tokens are [INST], [/INST], <<SYS>> and <</SYS>>. You can learn more about how to format Llama2 [here](https://huggingface.co/blog/llama2). At this point the input for the model should look something like this 
+
+[INST]<<SYS>> prompt + SCHEMA <</SYS>> natural language question [/INST]
+
+
+
+ 
  
 
 
