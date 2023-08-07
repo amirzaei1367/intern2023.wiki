@@ -4,6 +4,7 @@ Topic modeling is a form of unsupervised classfication of documents based on a h
 2) Reducing the dimension of the embedding model
 3) Clustering the reduced embeddings into topics
 4) construct the c-Tf-idf matrix 
+
 To learn more about bertopic, visit the [official documentation](https://maartengr.github.io/BERTopic/index.html)
 
 Each of these steps is modular which provides 
