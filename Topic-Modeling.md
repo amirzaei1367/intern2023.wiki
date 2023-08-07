@@ -7,4 +7,11 @@ Topic modeling is a form of unsupervised classfication of documents based on a h
 
 To learn more about bertopic, visit the [official documentation](https://maartengr.github.io/BERTopic/index.html)
 
-Each of these steps is modular which provides 
+Each step is modular, for example the default dimensionality reduction model that bertopic uses is UMAP but we can subsitute it with PCA. 
+
+The models used in this project are 
+1) bert-base-cased for the embedding model
+2) UMAP for the dimensionality reduction model
+3) KMeans for the clustering algorithm
+4) sklearn CountVectoizer for the tokenization and vectorization
+5) we then used MaximalMarginalRelevance to filter find the best words to be used as topics. 
