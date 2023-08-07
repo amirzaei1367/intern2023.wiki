@@ -14,3 +14,4 @@ Query the resume database using a text input, and display the results in a table
 ## Trademark Image Search 
 Trademark image search suggests relevant trademarks for an input image. Reach out to <a href="https://www.google.com"> Nicholas </a>or <a href="https://www.google.com"> MonTrell </a>for more details.<a href="https://www.google.com"> (read more) </a>
 
+## Caption Generation
