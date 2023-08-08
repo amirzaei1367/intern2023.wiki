@@ -1,6 +1,6 @@
 # **Introduction**
 
-## Trademark image search is a process that involves using machine learning techniques to suggest relevant trademarks based on textual descriptions. This is particularly useful for organizations and legal professionals who are searching for trademarks that closely match the description provided.
+### Trademark image search is a process that involves using machine learning techniques to suggest relevant trademarks based on textual descriptions. This is particularly useful for organizations and legal professionals who are searching for trademarks that closely match the description provided.
 
 ## **Installation and Dependencies**
 
@@ -11,7 +11,7 @@
 ### **tensorflow:** An open-source machine learning framework.
 ### **matplotlib:** For creating plots and visualizations.
 ### **scikit-learn:** For machine learning tools and preprocessing.
-### **sentence_transformers**: For utilizing pre-trained sentence embedding models.
+### **sentence_transformers:** For utilizing pre-trained sentence embedding models.
 
 You can install these dependencies using pip:
 pip install pandas numpy tensorflow matplotlib scikit-learn sentence_transformers
