@@ -60,5 +60,5 @@ The provided code demonstrates how to build and train a multi-label classificati
 
 * The trained model is evaluated using the test data and the final accuracy is printed.
 
-Relevance:
+**Relevance:**
 The code demonstrates a practical application of machine learning in the field of trademark search. It creates a neural network model that learns to suggest relevant trademarks based on textual descriptions. The data preprocessing steps ensure that the input data is properly prepared for training. Custom data generators help efficiently handle large datasets during training, and the use of early stopping prevents overfitting. The final accuracy evaluation helps gauge the performance of the model in suggesting relevant trademarks based on the provided descriptions.
