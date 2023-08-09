@@ -1,5 +1,5 @@
 ## **Introduction:**
- **### Trademark image search is a process that involves using machine learning techniques to suggest relevant trademarks based on textual descriptions. This is particularly useful for organizations and legal professionals who are searching for trademarks that closely match the description provided. **
+**Trademark image search is a process that involves using machine learning techniques to suggest relevant trademarks based on textual descriptions. This is particularly useful for organizations and legal professionals who are searching for trademarks that closely match the description provided.**
 
 **Installation and Dependencies:**
 
