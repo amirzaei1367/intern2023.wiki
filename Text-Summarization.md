@@ -1,16 +1,16 @@
 # Overview
 
 ## Libraries
-1. ### spacy:
+1. spacy:
    SpaCy is a comprehensive and efficient natural language processing library, designed for industrial-strength text processing and provides pre-trained language models for various languages. The library offers tools for tokenization, part-of-speech tagging, dependency parsing, named entity recognition, and more.
 
-2. ### STOP_WORDS from spacy.lang.en.stop_words:
+2. STOP_WORDS from spacy.lang.en.stop_words:
    `STOP_WORDS` is a predefined set of stop words specific to the English language, provided by the spaCy library. Stop words are commonly occurring words like "the," "and," "is," etc., that are often removed from text during analysis because they don't carry significant semantic meaning. By importing `STOP_WORDS`, you gain access to this set of words.
 
-3. ### punctuation from string:
+3. punctuation from string:
    `punctuation` is a predefined string constant from the `string` module in Python. It contains all the common punctuation characters such as period, comma, exclamation mark, question mark, etc. By using `punctuation`, you can easily identify and remove these punctuation symbols from the text.
 
-4. ### nlargest from heapq:
+4. nlargest from heapq:
    `heapq` is a built-in module in Python that provides heap-related functions, including the `nlargest` function. `nlargest` is used to retrieve the `n` largest elements from an iterable, typically a list or a dictionary. It works efficiently with large collections of data. In the context of your code, `nlargest` is utilized to select the top sentences with the highest scores for generating a summary.
 
 By combining these libraries and components, the code processes text using spaCy, calculates word frequencies, assigns scores to sentences based on word frequencies, and finally selects the most important sentences to create a summary. The `spacy` library plays a central role in linguistic analysis, while the other components help manage and process the text data efficiently.
