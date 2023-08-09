@@ -18,15 +18,15 @@ This project is dedicated to Image Caption Generation; here we have an image cap
 
 The system uses several Python libraries, including nltk, gensim, and cv2, to process text, load pre-trained word embeddings and handle image processing, respectively. The evaluation is done by comparing each generated caption against its original ground truth as well as all ground truth captions using cosine similarity as the similarity metric. 
 
-### nltk
+1.  **nltk**
 
 Natural Language Toolkit (NLTK) is a powerful library for natural language processing (NLP) tasks in Python. It provides various functionalities, such as tokenization, stemming, lemmatization, part-of-speech tagging, and more. In the context of the code, nltk is likely being used for tokenizing the generated captions and ground truth captions into individual words, preparing them for further processing and similarity calculation.
 
-### sklearn.metrics.pairwise
+2. **sklearn.metrics.pairwise**
 
 This module is part of the scikit-learn library, which is a Python machine learning library. The pairwise module in scikit-learn provides functions for calculating pairwise distances and similarities between data points. In the code, the cosine_similarity function from this module is used to calculate the cosine similarity between vector representations of the generated captions and ground truth captions. Cosine similarity is a common metric used to measure the similarity between two vectors, particularly in text-related tasks.
 
-### gensim.downloader
+3. **gensim.downloader**
 
 Gensim is a library for natural language processing and topic modeling. The downloader submodule in Gensim is used for accessing and downloading pre-trained word embeddings and language models. In the code, the api.load function from this module is used to load pre-trained word embeddings from the Gensim repository. Word embeddings are vector representations of words in a high-dimensional space, learned from large text corpora. These embeddings capture semantic relationships between words and are commonly used in various NLP tasks, including measuring similarity between text passages.
 
